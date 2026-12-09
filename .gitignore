@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# compiled extension built in place
+rsdiffraction/*.so
+rsdiffraction/*.pyd
+benchmarks/_ref_*.npy

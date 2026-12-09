@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64", "pybind11>=2.10"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsdiffraction"
+version = "0.1.0"
+description = "Fast FFT-based Rayleigh-Sommerfeld diffraction (Shen & Wang 2006) with AVX-512 kernels"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy>=1.4"]
+
+[tool.setuptools]
+packages = ["rsdiffraction"]
